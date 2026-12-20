@@ -313,7 +313,7 @@ jobs:
 
       - name: Analyze with CodeQL
         if: steps.detect-python.outputs.python == 'true'
-        uses: github/codeql-action/analyze@4187e74d05793876e9989daffde9c3e66b4acd07
+        uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c
 
       - name: Record CodeQL applicability
         if: steps.detect-python.outputs.python != 'true'
